@@ -16,6 +16,7 @@ Buka `index.html` di browser modern. Tidak perlu instalasi atau server. Pemroses
 - Interpolasi tinggi, sedang, atau piksel tajam.
 - AI lokal Real-ESRGAN ×4 untuk membangun ulang detail foto, kemudian diubah ke faktor keluaran terpilih.
 - Ekspor PNG, JPG, atau SVG.
+- Ekspor SVG vektor hasil trace: bidang warna menjadi objek path terpisah yang dapat dipilih, diubah warnanya, dan diatur ulang di CorelDRAW.
 - Jika sumber berupa SVG, aplikasi otomatis memilih mesin Standar dan ekspor SVG agar objek vektor dipertahankan.
 - Penggeser penajaman untuk meningkatkan ketegasan tepi.
 - Hasil dibatasi sampai 16 megapiksel agar penajaman tetap stabil di memori browser.
@@ -27,6 +28,8 @@ Mode AI adalah pilihan bawaan. Saat dipakai, aplikasi mengunduh ONNX Runtime Web
 Mode Standar memakai interpolasi browser dan penajaman tepi, bukan model AI. Pratinjau menyesuaikan kedua gambar ke kotak tampilan yang sama; cek angka resolusi di bagian atas pratinjau untuk membandingkan jumlah piksel hasilnya.
 
 SVG sumber tetap berupa vektor saat diekspor sebagai SVG; elemen sumber dipertahankan dan ukuran halaman diperbesar sesuai skala. Buka file hasil `.svg` di CorelDRAW untuk mengedit objek dan gunakan SVG untuk cetak agar bentuk vektor tetap tajam pada berbagai ukuran. Jika sumbernya foto atau raster yang tertanam, bagian tersebut tetap raster dan tidak berubah menjadi kurva vektor yang dapat diedit per titik.
+
+Untuk foto, pilih **SVG vektor · edit garis & warna** dan atur jumlah warna. Ini men-trace gambar menjadi path dan bidang warna yang dapat diedit di CorelDRAW. Hasil terbaik untuk logo, ikon, dan ilustrasi dengan warna terbatas. Foto dapat menghasilkan banyak bentuk berwarna dan tidak akan sama persis dengan foto asli. Jika ingin mempertahankan piksel foto, pilih PNG/JPG atau SVG gambar tertanam.
 
 Ekspor JPG dapat menghilangkan transparansi. Gunakan PNG untuk mempertahankannya.
 
