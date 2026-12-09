@@ -14,7 +14,7 @@ Buka `index.html` di browser modern. Tidak perlu instalasi atau server. Pemroses
 - Zoom bersama dengan roda mouse atau tombol `+` / `−`; tombol `↺` mengatur ulang zoom.
 - Geser gambar dengan menahan klik kiri dan menariknya; pratinjau asli dan hasil bergerak bersama.
 - Interpolasi tinggi, sedang, atau piksel tajam.
-- AI lokal Real-ESRGAN ×4 untuk membangun ulang detail foto, kemudian diubah ke faktor keluaran terpilih.
+- AI lokal Real-ESRGAN ×4 untuk membangun ulang detail foto, dengan pilihan model detail tinggi atau model ringan.
 - Ekspor PNG, JPG, atau SVG.
 - Ekspor SVG vektor hasil trace: bidang warna menjadi objek path terpisah yang dapat dipilih, diubah warnanya, dan diatur ulang di CorelDRAW.
 - Jika sumber berupa SVG, aplikasi otomatis memilih mesin Standar dan ekspor SVG agar objek vektor dipertahankan.
@@ -23,7 +23,7 @@ Buka `index.html` di browser modern. Tidak perlu instalasi atau server. Pemroses
 
 ## Catatan format dan kualitas
 
-Mode AI adalah pilihan bawaan. Saat dipakai, aplikasi mengunduh ONNX Runtime Web dan model Real-ESRGAN sekitar 5 MB; inferensi gambar berjalan di perangkat Anda. Mode AI membutuhkan koneksi internet untuk mengunduhnya. Model ini ditujukan untuk foto dan dapat membentuk tekstur yang masuk akal dari detail yang hilang; periksa hasilnya untuk memastikan tekstur tetap sesuai sumber. Untuk SVG yang ingin tetap vektor dan PNG dengan transparansi, pilih mode Standar.
+Mode AI adalah pilihan bawaan dan gratis. Inferensi berjalan di perangkat Anda, tanpa API berbayar. Model **Detail tinggi** menggunakan Real-ESRGAN x4plus ONNX (~34 MB) melalui WebGPU. Jika perangkat tidak mendukung model tersebut, aplikasi otomatis memakai model ringan (~5 MB). Model ringan juga dapat dipilih langsung untuk ponsel/perangkat dengan memori terbatas. Model dan runtime diunduh saat pertama dipakai dan memerlukan koneksi internet. Model super-resolution dapat membentuk tekstur yang masuk akal dari detail yang hilang; periksa hasilnya untuk memastikan detail tetap sesuai sumber. Untuk SVG yang ingin tetap vektor dan PNG dengan transparansi, pilih mode Standar.
 
 Mode Standar memakai interpolasi browser dan penajaman tepi, bukan model AI. Pratinjau menyesuaikan kedua gambar ke kotak tampilan yang sama; cek angka resolusi di bagian atas pratinjau untuk membandingkan jumlah piksel hasilnya.
 
@@ -33,5 +33,5 @@ Untuk foto, pilih **SVG vektor · edit garis & warna** dan atur jumlah warna. In
 
 Ekspor JPG dapat menghilangkan transparansi. Gunakan PNG untuk mempertahankannya.
 
-Model AI: [Real-ESRGAN general x4v3](https://huggingface.co/vlad-grig/realesr-general-x4v3-onnx), lisensi BSD-3-Clause. Runtime: [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/).
+Model AI: [Real-ESRGAN x4plus ONNX](https://huggingface.co/othytenk/realesrgan-x4plus) (lisensi BSD-3-Clause) dan [Real-ESRGAN general x4v3](https://huggingface.co/vlad-grig/realesr-general-x4v3-onnx). Runtime: [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/).
 
